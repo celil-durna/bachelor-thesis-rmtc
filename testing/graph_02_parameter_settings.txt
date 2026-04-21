@@ -1,0 +1,10 @@
+root r = 1
+Budget B = 70% of MST Costs
+
+time Limit for CMSA and all CMSA variants 60 sec but no needed for exact algorithm because small graph
+
+cmsa Parameters: n_a = 11, age_max = 4, d_rate = 0.8
+
+cmsa_bsf additional parameter: milp time limit 10 sec
+
+cmsa_heuristics additional parameters: ApproxNearGreedy running every 5 seconds, and ApproxNearGreedy runtime limit of 10 seconds

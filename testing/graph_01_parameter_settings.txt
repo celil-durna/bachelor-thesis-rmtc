@@ -1,0 +1,2 @@
+root r = 1
+Budget B = 10
